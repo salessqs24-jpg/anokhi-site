@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "eyebrow": "SS26 Edit — Made in Rajasthan",
+    "headlinePlain": "Cut for how",
+    "headlineEm": "you actually move.",
+    "paragraph": "Hand-blocked prints, breathable weaves, and silhouettes built from real bodies — not runway mannequins. Every piece is finished by artisans in Udaipur, one bolt of cloth at a time.",
+    "ctaPrimary": "Shop the Edit",
+    "ctaSecondary": "Our Craft",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000&q=80&auto=format&fit=crop",
+    "swatchLabel": "Handloom Cotton — 04"
+  },
+  "ticker": [
+    "Block Print",
+    "Handloom Cotton",
+    "Bias-Cut Dresses",
+    "Chanderi Silk",
+    "Everyday Tailoring",
+    "Small-Batch Runs"
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "The Wrap, Terracotta",
+      "fabric": "COTTON / 04",
+      "price": "3,450",
+      "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=900&q=80&auto=format&fit=crop",
+      "big": true
+    },
+    {
+      "id": "p2",
+      "name": "Linen Shirt Set",
+      "fabric": "LINEN / 07",
+      "price": "2,890",
+      "image": "https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=700&q=80&auto=format&fit=crop",
+      "big": false
+    },
+    {
+      "id": "p3",
+      "name": "Block-Print Midi",
+      "fabric": "COTTON / 11",
+      "price": "2,190",
+      "image": "https://images.unsplash.com/photo-1499939667766-4afceb292d05?w=700&q=80&auto=format&fit=crop",
+      "big": false
+    },
+    {
+      "id": "p4",
+      "name": "The Rust Jumpsuit",
+      "fabric": "TWILL / 02",
+      "price": "3,990",
+      "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=700&q=80&auto=format&fit=crop",
+      "big": false
+    },
+    {
+      "id": "p5",
+      "name": "Chanderi Saree",
+      "fabric": "SILK / 01",
+      "price": "5,250",
+      "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=700&q=80&auto=format&fit=crop",
+      "big": false
+    }
+  ],
+  "philosophy": {
+    "eyebrow": "Why we cut this way",
+    "heading": "Every seam is finished by a name we know.",
+    "paragraphs": [
+      "We work with six family-run print and stitching units around Udaipur. No two runs of a print are identical, because the block is inked and pressed by hand, one length of cloth at a time.",
+      "Sizing is built from a block we re-fit every season using real measurements from our own customers — not a standard chart carried over from a factory catalogue."
+    ],
+    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80&auto=format&fit=crop",
+    "stats": [
+      {
+        "value": "6",
+        "label": "Artisan units"
+      },
+      {
+        "value": "120",
+        "label": "Pieces per run"
+      },
+      {
+        "value": "XS–3XL",
+        "label": "One block, all sizes"
+      }
+    ]
+  },
+  "lookbook": [
+    {
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80&auto=format&fit=crop",
+      "caption": "01 / Lake Palace, morning light"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80&auto=format&fit=crop",
+      "caption": "02 / City Palace stepwell"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1554141773-92ea3ccd97b8?w=600&q=80&auto=format&fit=crop",
+      "caption": "03 / Old city rooftop"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80&auto=format&fit=crop",
+      "caption": "04 / Market lane, dusk"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "The wrap dress fits exactly like the size chart promised — no returns, no guessing. First brand that's happened with.",
+      "name": "Meera K., Jaipur"
+    },
+    {
+      "quote": "You can tell the print is hand-blocked — mine has a tiny variation from the one my sister ordered. Made it feel like ours.",
+      "name": "Ridhima S., Udaipur"
+    },
+    {
+      "quote": "Linen set survives a full day of travel without looking slept in. That's the whole review.",
+      "name": "Aarohi P., Mumbai"
+    }
+  ],
+  "newsletter": {
+    "heading": "Get first look at the next run",
+    "subtext": "One email when a new edit drops. No noise between."
+  },
+  "footer": {
+    "tagline": "Small-batch women's clothing, hand-finished in Udaipur, Rajasthan. Built for real bodies and real days."
+  }
+}

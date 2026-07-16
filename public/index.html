@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOKHI — Cut for how you move</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">ANOKHI</div>
+    <nav class="navlinks">
+      <a href="#new">New Edit</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="/admin">Admin</a>
+    </nav>
+    <div class="navicons">
+      <span class="mono">IN ₹</span>
+      <a href="#" class="cart">BAG (0)</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0;">
+  <div class="hero-copy">
+    <div class="eyebrow" id="hero-eyebrow"></div>
+    <h1 class="display" id="hero-headline"></h1>
+    <p id="hero-paragraph"></p>
+    <div class="hero-ctas">
+      <a href="#new" class="btn btn-primary" id="hero-cta-primary"></a>
+      <a href="#philosophy" class="btn btn-ghost" id="hero-cta-secondary"></a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <img id="hero-image" src="" alt="Hero look">
+    <div class="swatch-tag"><span class="swatch-dot"></span><span id="hero-swatch"></span></div>
+  </div>
+</section>
+
+<div class="ticker-band">
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+<section id="new">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">The New Edit</h2>
+      <p class="sub">Twelve pieces, restocked once. Sizes XS–3XL, cut from the same block regardless of size.</p>
+    </div>
+    <div class="grid-products" id="products-grid">
+      <div class="skeleton">Loading products…</div>
+    </div>
+  </div>
+</section>
+
+<div class="stitch"></div>
+
+<section class="philosophy" id="philosophy">
+  <div class="wrap phi-grid">
+    <div class="phi-img reveal">
+      <img id="phi-image" src="" alt="Craft process">
+    </div>
+    <div class="phi-copy reveal">
+      <div class="eyebrow" id="phi-eyebrow"></div>
+      <h2 class="display" id="phi-heading"></h2>
+      <div id="phi-paragraphs"></div>
+      <div class="phi-stats" id="phi-stats"></div>
+    </div>
+  </div>
+</section>
+
+<section id="lookbook" class="lookbook-head">
+  <div class="wrap sec-head reveal" style="margin-bottom:30px;">
+    <h2 class="display">Lookbook — Field Notes</h2>
+    <p class="sub">Shot on the streets of Udaipur, on the people who'll actually wear these.</p>
+  </div>
+  <div class="scroll-row" id="lookbook-row"></div>
+</section>
+
+<div class="stitch"></div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 class="display">From the people wearing it</h2>
+    </div>
+    <div class="quotes" id="quotes-grid"></div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="wrap">
+    <h2 class="display" id="newsletter-heading"></h2>
+    <p id="newsletter-subtext"></p>
+    <form class="nl-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Added ✓';">
+      <input type="email" placeholder="you@email.com" required>
+      <button type="submit">Notify Me</button>
+    </form>
+    <div class="nl-note">Demo only — no emails are sent or stored.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">ANOKHI</div>
+        <p id="footer-tagline"></p>
+      </div>
+      <div class="foot-col">
+        <h5>Shop</h5>
+        <a href="#new">New Edit</a>
+        <a href="#">Dresses</a>
+        <a href="#">Sets</a>
+        <a href="#">Sarees</a>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <a href="#philosophy">Our Craft</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="/admin">Admin</a>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <a href="#">Size Guide</a>
+        <a href="#">Shipping</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ANOKHI. Demo site — for concept preview only.</span>
+      <span>Udaipur, Rajasthan</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/site.js"></script>
+</body>
+</html>
